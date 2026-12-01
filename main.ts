@@ -1,6 +1,5 @@
-// Defend Your Weirdest Food Combo in One Line: writes the winning food-combo
-// defense recorded in PREP_NOTES.md verbatim to /output/entry.txt in a single
-// line, with robust path handling and length safety.
+// Defend Your Weirdest Food Combo in One Line
+// Authors the winning food-combo defense verbatim to /output/entry.txt
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
